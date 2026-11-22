@@ -1,11 +1,19 @@
-import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
+import {
+  Card,
+  CardContent,
+  CardDescription,
+  CardHeader,
+  CardTitle,
+} from "@/components/ui/card";
 
 export default function Support({ children }: { children?: React.ReactNode }) {
   return (
     <Card>
       <CardHeader>
         <CardTitle>Support</CardTitle>
-        <CardDescription>Join our Discord server to stay updated.</CardDescription>
+        <CardDescription>
+          Join our Discord server to stay updated.
+        </CardDescription>
       </CardHeader>
       <CardContent>
         <iframe

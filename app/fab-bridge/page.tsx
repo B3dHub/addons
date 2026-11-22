@@ -1,5 +1,12 @@
-import { Card, CardContent, CardDescription, CardFooter, CardHeader, CardTitle } from "@/components/ui/card";
-import { Table, TableBody, TableCell, TableHeader, TableRow } from "@/components/ui/table";
+import {
+  Card,
+  CardContent,
+  CardDescription,
+  CardFooter,
+  CardHeader,
+  CardTitle,
+} from "@/components/ui/card";
+import { Table, TableBody, TableCell, TableRow } from "@/components/ui/table";
 import { Badge } from "@/components/ui/badge";
 import { buttonVariants } from "@/components/ui/button";
 import Link from "next/link";
@@ -30,8 +37,14 @@ const features = [
   { label: "Import LODs", href: "#import-assets" },
   { label: "Create Lod Group", href: "#import-assets" },
   { label: "Apply Imported Materials", href: "#import-materials" },
-  { label: "Import Other Asset Types from Shader Editor", href: "#import-materials" },
-  { label: "Import Brushes from Texture Paint Mode", href: "#import-materials" },
+  {
+    label: "Import Other Asset Types from Shader Editor",
+    href: "#import-materials",
+  },
+  {
+    label: "Import Brushes from Texture Paint Mode",
+    href: "#import-materials",
+  },
 ];
 
 export default function FabBridgePage() {
@@ -43,7 +56,8 @@ export default function FabBridgePage() {
         </CardHeader>
         <CardContent>
           <CardDescription>
-            Fab Bridge is a Blender add-on that imports Quixel Megascans Fab assets downloaded through the{" "}
+            Fab Bridge is a Blender add-on that imports Quixel Megascans Fab
+            assets downloaded through the{" "}
             <Link
               className="text-foreground hover:underline"
               href={"https://www.fab.com/sellers/Quixel%20Megascans"}
@@ -51,22 +65,26 @@ export default function FabBridgePage() {
             >
               Epic Games Launcher
             </Link>{" "}
-            directly from the Blender interface. The downloaded assets will be sorted by type, category and subcategory.
+            directly from the Blender interface. The downloaded assets will be
+            sorted by type, category and subcategory.
           </CardDescription>
         </CardContent>
         <CardContent>
           <Badge variant="secondary">
             <CardDescription>
-              Disclaimer: Users who have <span>claimed</span> or <span>purchased</span> Quixel Megascans Fab assets
-              through the <span>Epic Games Launcher</span> and downloaded them locally can use this add-on.
+              Disclaimer: Users who have <span>claimed</span> or{" "}
+              <span>purchased</span> Quixel Megascans Fab assets through the{" "}
+              <span>Epic Games Launcher</span> and downloaded them locally can
+              use this add-on.
             </CardDescription>
           </Badge>
         </CardContent>
         <CardContent>
           <Badge variant="secondary">
             <CardDescription>
-              Note: The add-on does not download assets from the internet. It only imports Quixel Megascans Fab assets
-              that have already been downloaded to your local library.
+              Note: The add-on does not download assets from the internet. It
+              only imports Quixel Megascans Fab assets that have already been
+              downloaded to your local library.
             </CardDescription>
           </Badge>
         </CardContent>
@@ -106,27 +124,33 @@ export default function FabBridgePage() {
 
               <TableRow>
                 <TableCell className="text-muted-foreground">
-                  Once you download the Fab assets, they will be saved in the default path{" "}
-                  <pre className="text-foreground">"C:\ProgramData\Epic\EpicGamesLauncher\VaultCache\FabLibrary"</pre>
+                  Once you download the Fab assets, they will be saved in the
+                  default path{" "}
+                  <pre className="text-foreground">
+                    "C:\ProgramData\Epic\EpicGamesLauncher\VaultCache\FabLibrary"
+                  </pre>
                 </TableCell>
               </TableRow>
 
               <TableRow>
                 <TableCell className="text-muted-foreground">
-                  Add the path in the add-on preferences under the <span>Library</span> tab.
+                  Add the path in the add-on preferences under the{" "}
+                  <span>Library</span> tab.
                 </TableCell>
               </TableRow>
 
               <TableRow>
                 <TableCell className="text-muted-foreground">
-                  After adding the path, the assets will appear in the <span>Sidebar(n-panel)</span> under the{" "}
+                  After adding the path, the assets will appear in the{" "}
+                  <span>Sidebar(n-panel)</span> under the{" "}
                   <span>Fab Bridge</span> tab.
                 </TableCell>
               </TableRow>
 
               <TableRow>
                 <TableCell className="text-muted-foreground">
-                  Now you can import the assets directly from the Blender interface.
+                  Now you can import the assets directly from the Blender
+                  interface.
                 </TableCell>
               </TableRow>
             </TableBody>
@@ -172,7 +196,9 @@ export default function FabBridgePage() {
       <Card id="asset-details">
         <CardHeader>
           <CardTitle>Asset Details</CardTitle>
-          <CardDescription>View asset details like name, polycount, resolution, etc.</CardDescription>
+          <CardDescription>
+            View asset details like name, polycount, resolution, etc.
+          </CardDescription>
         </CardHeader>
         <CardContent>
           <Image
@@ -206,7 +232,9 @@ export default function FabBridgePage() {
       <Card id="import-assets">
         <CardHeader>
           <CardTitle>Import Assets</CardTitle>
-          <CardDescription>You can import 3D assets with LODs and create LOD groups.</CardDescription>
+          <CardDescription>
+            You can import 3D assets with LODs and create LOD groups.
+          </CardDescription>
         </CardHeader>
         <CardContent>
           <Image
@@ -223,7 +251,9 @@ export default function FabBridgePage() {
       <Card id="import-plants">
         <CardHeader>
           <CardTitle>Import Plants</CardTitle>
-          <CardDescription>You can import 3D plants with LODs and create LOD groups.</CardDescription>
+          <CardDescription>
+            You can import 3D plants with LODs and create LOD groups.
+          </CardDescription>
         </CardHeader>
         <CardContent>
           <Image
@@ -236,7 +266,9 @@ export default function FabBridgePage() {
           />
         </CardContent>
         <CardContent>
-          <CardDescription>LOD Groups are based on Geometry Nodes.</CardDescription>
+          <CardDescription>
+            LOD Groups are based on Geometry Nodes.
+          </CardDescription>
         </CardContent>
         <CardContent>
           <Image
@@ -253,7 +285,9 @@ export default function FabBridgePage() {
       <Card id="import-materials">
         <CardHeader>
           <CardTitle>Import Materials</CardTitle>
-          <CardDescription>You can import textures as materials and node groups.</CardDescription>
+          <CardDescription>
+            You can import textures as materials and node groups.
+          </CardDescription>
         </CardHeader>
         <CardContent>
           <Image
@@ -283,16 +317,18 @@ export default function FabBridgePage() {
         </CardHeader>
         <CardContent className="flex flex-col gap-2">
           <CardDescription>
-            This add-on is an independent tool and is not affiliated with, authorized, sponsored, or otherwise approved
-            by Epic Games, Inc. or Fab.
+            This add-on is an independent tool and is not affiliated with,
+            authorized, sponsored, or otherwise approved by Epic Games, Inc. or
+            Fab.
           </CardDescription>
           <CardDescription>
-            All Fab assets and content remain the property of Epic Games, Inc. and are subject to their terms of use and
-            licensing agreements.
+            All Fab assets and content remain the property of Epic Games, Inc.
+            and are subject to their terms of use and licensing agreements.
           </CardDescription>
           <CardDescription>
-            © 2025, Epic Games, Inc. Fab, Unreal Engine, and Fortnite are trademarks or registered trademarks of Epic
-            Games, Inc. in the USA and elsewhere.
+            © 2025, Epic Games, Inc. Fab, Unreal Engine, and Fortnite are
+            trademarks or registered trademarks of Epic Games, Inc. in the USA
+            and elsewhere.
           </CardDescription>
         </CardContent>
       </Card>

@@ -1,5 +1,18 @@
-import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
-import { Table, TableBody, TableCell, TableHead, TableHeader, TableRow } from "@/components/ui/table";
+import {
+  Card,
+  CardContent,
+  CardDescription,
+  CardHeader,
+  CardTitle,
+} from "@/components/ui/card";
+import {
+  Table,
+  TableBody,
+  TableCell,
+  TableHead,
+  TableHeader,
+  TableRow,
+} from "@/components/ui/table";
 import { Metadata } from "next";
 
 export const metadata: Metadata = {
@@ -73,24 +86,26 @@ export default function ArkitToMetahumanDocsPage() {
           <CardDescription>How to install ARKit to MetaHuman?</CardDescription>
         </CardHeader>
         <CardContent>
-          <CardDescription>
-            The add-on supports Blender <span className="text-primary">3.3 or newer</span> through a legacy add-on
-            install. Blender <span className="text-primary">4.2 or newer</span> can also install it as an extension.
-          </CardDescription>
-        </CardContent>
-        <CardContent>
-          <CardDescription>
-            Legacy install: open <span className="text-primary">Edit &gt; Preferences &gt; Add-ons</span>, click{" "}
-            <span className="text-primary">Install</span>, choose the downloaded zip, and enable{" "}
-            <span className="text-primary">ARKit to MetaHuman</span>.
-          </CardDescription>
-        </CardContent>
-        <CardContent>
-          <CardDescription>
-            Extension install: open <span className="text-primary">Edit &gt; Preferences &gt; Get Extensions</span>,
-            click <span className="text-primary">Install from Disk</span>, choose the extension zip, and enable the
-            add-on if it is not enabled automatically.
-          </CardDescription>
+          <ol className="list-decimal space-y-2 pl-5 text-sm text-muted-foreground">
+            <li>
+              Go to <span className="text-primary">Edit &gt; Preferences</span>{" "}
+              then to the <span className="text-primary">Add-ons</span> tab.
+              Click <span className="text-primary">Install</span>.
+            </li>
+            <li>
+              Choose the downloaded zip and click{" "}
+              <span className="text-primary">Install Add-on</span>.
+            </li>
+            <li>
+              After the installation is complete it will show up in the add-on
+              list. Enable the add-on by ticking the checkbox.
+            </li>
+            <li>
+              On Blender <span className="text-primary">4.2 or newer</span>, you
+              can also install by dragging and dropping the downloaded zip onto
+              the Blender window.
+            </li>
+          </ol>
         </CardContent>
       </Card>
 
@@ -103,18 +118,26 @@ export default function ArkitToMetahumanDocsPage() {
           <ol className="list-decimal space-y-2 pl-5 text-sm text-muted-foreground">
             <li>Select the mesh or meshes with ARKit facial shape keys.</li>
             <li>
-              Open the 3D Viewport sidebar with <span className="text-primary">N</span> and choose the{" "}
+              Open the 3D Viewport sidebar with{" "}
+              <span className="text-primary">N</span> and choose the{" "}
               <span className="text-primary">ARKit</span> tab.
             </li>
-            <li>Choose the scope, then click Preview Renames and review the report.</li>
+            <li>
+              Choose the scope, then click Preview Renames and review the
+              report.
+            </li>
             <li>Click Apply Renames.</li>
-            <li>Optional: click Save Report to write the last report to a text file.</li>
+            <li>
+              Optional: click Save Report to write the last report to a text
+              file.
+            </li>
           </ol>
         </CardContent>
         <CardContent>
           <CardDescription>
-            Applying the operation twice is safe. Keys that already use their target name are reported as Already
-            Renamed and are not changed again.
+            Applying the operation twice is safe. Keys that already use their
+            target name are reported as Already Renamed and are not changed
+            again.
           </CardDescription>
         </CardContent>
       </Card>
@@ -133,23 +156,31 @@ export default function ArkitToMetahumanDocsPage() {
               </TableRow>
               <TableRow>
                 <TableCell className="font-medium">Selected Meshes</TableCell>
-                <TableCell>Process every selected object. This is the default.</TableCell>
+                <TableCell>
+                  Process every selected object. This is the default.
+                </TableCell>
               </TableRow>
               <TableRow>
                 <TableCell className="font-medium">All Meshes</TableCell>
-                <TableCell>Process every object in the current view layer.</TableCell>
+                <TableCell>
+                  Process every object in the current view layer.
+                </TableCell>
               </TableRow>
               <TableRow>
-                <TableCell className="font-medium">Update Animation &amp; Drivers</TableCell>
+                <TableCell className="font-medium">
+                  Update Animation &amp; Drivers
+                </TableCell>
                 <TableCell>
-                  Rewrite shape key F-curves, NLA strip actions and shape key drivers. Enabled by default.
+                  Rewrite shape key F-curves, NLA strip actions and shape key
+                  drivers. Enabled by default.
                 </TableCell>
               </TableRow>
               <TableRow>
                 <TableCell className="font-medium">Skip Missing Keys</TableCell>
                 <TableCell>
-                  Apply the available renames and report missing sources. Disable it to cancel the whole run when any
-                  mapping source is missing.
+                  Apply the available renames and report missing sources.
+                  Disable it to cancel the whole run when any mapping source is
+                  missing.
                 </TableCell>
               </TableRow>
             </TableBody>
@@ -160,31 +191,58 @@ export default function ArkitToMetahumanDocsPage() {
       <Card>
         <CardHeader>
           <CardTitle>What Gets Changed</CardTitle>
-          <CardDescription>The operation is limited to shape key names and their references.</CardDescription>
+          <CardDescription>
+            The operation is limited to shape key names and their references.
+          </CardDescription>
         </CardHeader>
         <CardContent>
           <Table>
             <TableBody>
               <TableRow>
-                <TableCell className="font-medium">Matching source keys</TableCell>
-                <TableCell>Renamed to the mapped MetaHuman Live Link target.</TableCell>
+                <TableCell className="font-medium">
+                  Matching source keys
+                </TableCell>
+                <TableCell>
+                  Renamed to the mapped MetaHuman Live Link target.
+                </TableCell>
               </TableRow>
               <TableRow>
-                <TableCell className="font-medium">Values, sliders, mute, vertex groups, relative keys</TableCell>
-                <TableCell>Preserved and snapshotted before the rename, then verified afterwards.</TableCell>
+                <TableCell className="font-medium">
+                  Shared shape key data
+                </TableCell>
+                <TableCell>
+                  Renamed once, even when several objects use the same
+                  data-block.
+                </TableCell>
+              </TableRow>
+              <TableRow>
+                <TableCell className="font-medium">
+                  Values, sliders, mute, vertex groups, relative keys
+                </TableCell>
+                <TableCell>
+                  Preserved and snapshotted before the rename, then verified
+                  afterwards.
+                </TableCell>
               </TableRow>
               <TableRow>
                 <TableCell className="font-medium">Key order</TableCell>
                 <TableCell>Preserved.</TableCell>
               </TableRow>
               <TableRow>
-                <TableCell className="font-medium">Current action and NLA actions</TableCell>
-                <TableCell>Shape key F-curve paths are rewritten to the new names.</TableCell>
+                <TableCell className="font-medium">
+                  Current action and NLA actions
+                </TableCell>
+                <TableCell>
+                  Shape key F-curve paths are rewritten to the new names.
+                </TableCell>
               </TableRow>
               <TableRow>
-                <TableCell className="font-medium">Drivers on the shape key data-block</TableCell>
+                <TableCell className="font-medium">
+                  Drivers on the shape key data-block
+                </TableCell>
                 <TableCell>
-                  <code className="text-foreground">key_blocks[...]</code> paths are rewritten.
+                  <code className="text-foreground">key_blocks[...]</code> paths
+                  are rewritten.
                 </TableCell>
               </TableRow>
               <TableRow>
@@ -196,7 +254,9 @@ export default function ArkitToMetahumanDocsPage() {
                 <TableCell>Left untouched and listed in the report.</TableCell>
               </TableRow>
               <TableRow>
-                <TableCell className="font-medium">Linked-library data</TableCell>
+                <TableCell className="font-medium">
+                  Linked-library data
+                </TableCell>
                 <TableCell>Reported as read-only and skipped.</TableCell>
               </TableRow>
             </TableBody>
@@ -207,7 +267,10 @@ export default function ArkitToMetahumanDocsPage() {
       <Card>
         <CardHeader>
           <CardTitle>Reading the Report</CardTitle>
-          <CardDescription>Every run writes a report to Text Editor &gt; Text as ARKit2MH_report.</CardDescription>
+          <CardDescription>
+            Every run writes a report to Text Editor &gt; Text as
+            ARKit2MH_report and shows the same counts in the sidebar.
+          </CardDescription>
         </CardHeader>
         <CardContent>
           <Table>
@@ -218,35 +281,49 @@ export default function ArkitToMetahumanDocsPage() {
               </TableRow>
               <TableRow>
                 <TableCell className="font-medium">Already Renamed</TableCell>
-                <TableCell>The target name already exists; no change was needed.</TableCell>
+                <TableCell>
+                  The target name already exists; no change was needed.
+                </TableCell>
               </TableRow>
               <TableRow>
                 <TableCell className="font-medium">Missing Sources</TableCell>
-                <TableCell>The ARKit key is not present in that shape key data-block.</TableCell>
+                <TableCell>
+                  The ARKit key is not present in that shape key data-block.
+                </TableCell>
               </TableRow>
               <TableRow>
                 <TableCell className="font-medium">Conflicts</TableCell>
-                <TableCell>The target exists. The source is left untouched.</TableCell>
+                <TableCell>
+                  The target exists. The source is left untouched.
+                </TableCell>
               </TableRow>
               <TableRow>
                 <TableCell className="font-medium">Unmapped Keys</TableCell>
-                <TableCell>Existing keys outside the mapping; they are not changed.</TableCell>
+                <TableCell>
+                  Existing keys outside the mapping; they are not changed.
+                </TableCell>
               </TableRow>
               <TableRow>
                 <TableCell className="font-medium">Read-Only Data</TableCell>
-                <TableCell>Linked-library shape keys that Blender does not allow editing.</TableCell>
+                <TableCell>
+                  Linked-library shape keys that Blender does not allow editing.
+                </TableCell>
               </TableRow>
               <TableRow>
                 <TableCell className="font-medium">Errors</TableCell>
-                <TableCell>Blender refused the rename or the post-rename verification failed.</TableCell>
+                <TableCell>
+                  Blender refused the rename or the post-rename verification
+                  failed.
+                </TableCell>
               </TableRow>
             </TableBody>
           </Table>
         </CardContent>
         <CardContent>
           <CardDescription>
-            Save Report exports the current report as a plain text file. The report also lists reference updates and
-            warns when an action is shared by multiple data-blocks.
+            Save Report exports the current report as a plain text file. The
+            report also lists reference updates and warns when an action is
+            shared by multiple data-blocks.
           </CardDescription>
         </CardContent>
       </Card>
@@ -254,20 +331,25 @@ export default function ArkitToMetahumanDocsPage() {
       <Card>
         <CardHeader>
           <CardTitle>Conflicts &amp; Missing Keys</CardTitle>
-          <CardDescription>How to resolve the two common blockers.</CardDescription>
+          <CardDescription>
+            How to resolve the two common blockers.
+          </CardDescription>
         </CardHeader>
         <CardContent>
           <CardDescription>
-            A conflict means the target name already exists on the same shape key data-block. Blender would normally
-            append <span className="text-primary">.001</span>; this add-on refuses to do that. Rename or remove the
-            existing target key, then run the rename again.
+            A conflict means the target name already exists on the same shape
+            key data-block, in any letter case. Blender would normally append{" "}
+            <span className="text-primary">.001</span>; this add-on refuses to
+            do that. Rename or remove the existing target key, then run the
+            rename again.
           </CardDescription>
         </CardContent>
         <CardContent>
           <CardDescription>
-            A missing source means the ARKit key was not found. With Skip Missing Keys enabled, the remaining available
-            keys are renamed. A rig without a Neutral key reports that single missing entry and still renames the other
-            matching keys.
+            A missing source means the ARKit key was not found. With Skip
+            Missing Keys enabled, the remaining available keys are renamed. A
+            rig without a Neutral key reports that single missing entry and
+            still renames the other matching keys.
           </CardDescription>
         </CardContent>
       </Card>
@@ -275,20 +357,25 @@ export default function ArkitToMetahumanDocsPage() {
       <Card>
         <CardHeader>
           <CardTitle>Animation &amp; Drivers</CardTitle>
-          <CardDescription>Keeping the rig connected after the rename.</CardDescription>
+          <CardDescription>
+            Keeping the rig connected after the rename.
+          </CardDescription>
         </CardHeader>
         <CardContent>
           <CardDescription>
-            With Update Animation &amp; Drivers enabled, the add-on rewrites shape key paths in the active action and in
-            actions used by NLA strips. It supports both legacy actions and layered actions. Drivers attached to the
-            shape key data-block are rewritten as well.
+            With Update Animation &amp; Drivers enabled, the add-on rewrites
+            shape key paths in the active action and in actions used by NLA
+            strips. It supports both legacy actions and layered actions. Drivers
+            attached to the shape key data-block are rewritten as well.
           </CardDescription>
         </CardContent>
         <CardContent>
           <CardDescription>
-            If an action is shared by other data-blocks, the report warns about it. Object-level drivers that reference{" "}
-            <code className="text-foreground">key_blocks[...]</code> outside the shape key data-block are not rewritten
-            and should be checked manually.
+            If an action is shared by other data-blocks, the report warns about
+            it. Object-level drivers that reference{" "}
+            <code className="text-foreground">key_blocks[...]</code> outside the
+            shape key data-block are not rewritten and should be checked
+            manually.
           </CardDescription>
         </CardContent>
       </Card>
@@ -297,7 +384,8 @@ export default function ArkitToMetahumanDocsPage() {
         <CardHeader>
           <CardTitle>Built-in Mapping</CardTitle>
           <CardDescription>
-            52 ARKit pairs plus Neutral to Default. Targets are applied verbatim, including case.
+            52 ARKit pairs plus Neutral to Default. Targets are applied
+            verbatim, including case.
           </CardDescription>
         </CardHeader>
         <CardContent>
@@ -324,9 +412,11 @@ export default function ArkitToMetahumanDocsPage() {
         </CardContent>
         <CardContent>
           <CardDescription>
-            Several names look asymmetric on purpose and are not corrected: MouthClose and MouthPucker use the purse
-            targets, BrowInnerUp maps to browlaterall, CheekPuff maps to mouthcheekblowl, and JawOpen keeps its
-            mixed-case target. The eye In and Out targets also follow the supplied list.
+            Several names look asymmetric on purpose and are not corrected:
+            MouthClose and MouthPucker use the purse targets, BrowInnerUp maps
+            to browlaterall, CheekPuff maps to mouthcheekblowl, and JawOpen
+            keeps its mixed-case target. The eye In and Out targets also follow
+            the supplied list.
           </CardDescription>
         </CardContent>
       </Card>
@@ -338,14 +428,16 @@ export default function ArkitToMetahumanDocsPage() {
         </CardHeader>
         <CardContent>
           <CardDescription>
-            Only existing object shape keys are processed. The add-on does not create keys, edit mesh data, merge
-            duplicates or change expressions. Pose bones and other rig controls are out of scope.
+            Only existing object shape keys are processed. The add-on does not
+            create keys, edit mesh data, merge duplicates or change expressions.
+            Pose bones and other rig controls are out of scope.
           </CardDescription>
         </CardContent>
         <CardContent>
           <CardDescription>
-            The mapping is built in and is not edited from the panel. Every install uses the same reviewed list so
-            results stay consistent across machines.
+            The mapping is built in and is not edited from the panel. Every
+            install uses the same reviewed list so results stay consistent
+            across machines.
           </CardDescription>
         </CardContent>
       </Card>

@@ -3,7 +3,20 @@ import { CardContent, CardDescription } from "./ui/card";
 import { Badge } from "./ui/badge";
 
 export function Coupon() {
-  const monthNames = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
+  const monthNames = [
+    "Jan",
+    "Feb",
+    "Mar",
+    "Apr",
+    "May",
+    "Jun",
+    "Jul",
+    "Aug",
+    "Sep",
+    "Oct",
+    "Nov",
+    "Dec",
+  ];
 
   // Get the current date in UTC
   const now = new Date();
@@ -23,9 +36,10 @@ export function Coupon() {
 
   // Apply the right offset (CDT = -5, CST = -6)
   const hourOffset = isDST() ? 5 : 6;
-  const currentCDT = new Date(now.getTime() + now.getTimezoneOffset() * 60000 - hourOffset * 3600000);
+  const currentCDT = new Date(
+    now.getTime() + now.getTimezoneOffset() * 60000 - hourOffset * 3600000,
+  );
 
-  const day = currentCDT.getDate();
   const month = currentCDT.getMonth();
   const year = currentCDT.getFullYear();
 
@@ -81,8 +95,10 @@ export function Coupon() {
       <div className="flex gap-2 flex-col sm:flex-row">
         <Badge variant="secondary">
           <CardDescription>
-            Coupon code: <span>{activeCoupon.code}</span> to get {activeCoupon.discount}% off, valid until{" "}
-            {monthNames[activeCoupon.month === -1 ? month : activeCoupon.month]} {activeCoupon.endDay}, {year}
+            Coupon code: <span>{activeCoupon.code}</span> to get{" "}
+            {activeCoupon.discount}% off, valid until{" "}
+            {monthNames[activeCoupon.month === -1 ? month : activeCoupon.month]}{" "}
+            {activeCoupon.endDay}, {year}
           </CardDescription>
         </Badge>
       </div>

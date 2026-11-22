@@ -13,7 +13,10 @@ export default function FeatureLinks({ features }: { features: Feature[] }) {
         <a
           key={feature.label}
           href={feature.href}
-          className={cn(buttonVariants({ variant: "outline", size: "sm" }), "rounded-full")}
+          className={cn(
+            buttonVariants({ variant: "outline", size: "sm" }),
+            "rounded-full",
+          )}
         >
           {feature.label}
         </a>

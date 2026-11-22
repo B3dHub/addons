@@ -1,9 +1,21 @@
-import { Card, CardContent, CardDescription, CardFooter, CardHeader, CardTitle } from "@/components/ui/card";
+import {
+  Card,
+  CardContent,
+  CardDescription,
+  CardHeader,
+  CardTitle,
+} from "@/components/ui/card";
 import { Data } from "./data";
 import Link from "next/link";
 import Image from "next/image";
 
-export default function OtherAddons({ active, refParam }: { active?: boolean; refParam?: string }) {
+export default function OtherAddons({
+  active,
+  refParam,
+}: {
+  active?: boolean;
+  refParam?: string;
+}) {
   const refQuery = refParam ? `?ref=${encodeURIComponent(refParam)}` : "";
   return (
     <Card>

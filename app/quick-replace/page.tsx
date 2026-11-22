@@ -1,5 +1,19 @@
-import { Card, CardContent, CardDescription, CardFooter, CardHeader, CardTitle } from "@/components/ui/card";
-import { Table, TableBody, TableCell, TableHead, TableHeader, TableRow } from "@/components/ui/table";
+import {
+  Card,
+  CardContent,
+  CardDescription,
+  CardFooter,
+  CardHeader,
+  CardTitle,
+} from "@/components/ui/card";
+import {
+  Table,
+  TableBody,
+  TableCell,
+  TableHead,
+  TableHeader,
+  TableRow,
+} from "@/components/ui/table";
 import { buttonVariants } from "@/components/ui/button";
 import Link from "next/link";
 import Support from "@/components/support";
@@ -31,9 +45,11 @@ export default function QuickReplacePage() {
         </CardHeader>
         <CardContent>
           <CardDescription>
-            Quick Replace is a Blender addon that replaces the mesh of selected objects with a particular object
-            mesh. Objects are organized into categories and lists, and you can cycle through them with convenient
-            hotkeys. It's an invaluable tool for blocking out layouts for game level design and more.
+            Quick Replace is a Blender addon that replaces the mesh of selected
+            objects with a particular object mesh. Objects are organized into
+            categories and lists, and you can cycle through them with convenient
+            hotkeys. It's an invaluable tool for blocking out layouts for game
+            level design and more.
           </CardDescription>
         </CardContent>
         {showCoupon && <Coupon />}
@@ -74,7 +90,9 @@ export default function QuickReplacePage() {
                   <code className="mr-1">CTRL</code>
                   <code className="mr-1">SCROLL</code>
                 </TableCell>
-                <TableCell>Loop from the active object in the object list.</TableCell>
+                <TableCell>
+                  Loop from the active object in the object list.
+                </TableCell>
               </TableRow>
               <TableRow>
                 <TableCell className="font-medium">
@@ -82,21 +100,27 @@ export default function QuickReplacePage() {
                   <code className="mr-1">CTRL</code>
                   <code className="mr-1">SCROLL</code>
                 </TableCell>
-                <TableCell>Switch the active category of the categories list.</TableCell>
+                <TableCell>
+                  Switch the active category of the categories list.
+                </TableCell>
               </TableRow>
               <TableRow>
                 <TableCell className="font-medium">
                   <code className="mr-1">ALT</code>
                   <code className="mr-1">{"["}</code>
                 </TableCell>
-                <TableCell>Rotate the selected objects -90 degrees along the Z-axis.</TableCell>
+                <TableCell>
+                  Rotate the selected objects -90 degrees along the Z-axis.
+                </TableCell>
               </TableRow>
               <TableRow>
                 <TableCell className="font-medium">
                   <code className="mr-1">ALT</code>
                   <code className="mr-1">{"]"}</code>
                 </TableCell>
-                <TableCell>Rotate the selected objects +90 degrees along the Z-axis.</TableCell>
+                <TableCell>
+                  Rotate the selected objects +90 degrees along the Z-axis.
+                </TableCell>
               </TableRow>
             </TableBody>
           </Table>
@@ -109,9 +133,12 @@ export default function QuickReplacePage() {
         </CardHeader>
         <CardContent>
           <CardDescription>
-            Create a new category by clicking the <code className="mr-1">+</code> button.
+            Create a new category by clicking the{" "}
+            <code className="mr-1">+</code> button.
           </CardDescription>
-          <CardDescription>Rename the active category by double clicking on it.</CardDescription>
+          <CardDescription>
+            Rename the active category by double clicking on it.
+          </CardDescription>
         </CardContent>
         <CardContent>
           <Image
@@ -126,10 +153,12 @@ export default function QuickReplacePage() {
         </CardContent>
         <CardContent>
           <CardDescription>
-            Remove the active category by clicking the <code className="mr-1">-</code> button.
+            Remove the active category by clicking the{" "}
+            <code className="mr-1">-</code> button.
           </CardDescription>
           <CardDescription>
-            Remove all the categories by holding <code className="mr-1">SHIFT</code> and clicking the{" "}
+            Remove all the categories by holding{" "}
+            <code className="mr-1">SHIFT</code> and clicking the{" "}
             <code className="mr-1">X</code> button.
           </CardDescription>
         </CardContent>
@@ -140,8 +169,12 @@ export default function QuickReplacePage() {
           <CardTitle>Objects List</CardTitle>
         </CardHeader>
         <CardContent>
-          <CardDescription>Add an object to the list from the dropdown.</CardDescription>
-          <CardDescription>Load selected objects into the list by clicking the reload button.</CardDescription>
+          <CardDescription>
+            Add an object to the list from the dropdown.
+          </CardDescription>
+          <CardDescription>
+            Load selected objects into the list by clicking the reload button.
+          </CardDescription>
         </CardContent>
         <CardContent>
           <Image
@@ -155,11 +188,12 @@ export default function QuickReplacePage() {
         </CardContent>
         <CardContent>
           <CardDescription>
-            Remove the active object by clicking the <code className="mr-1">X</code> button.
+            Remove the active object by clicking the{" "}
+            <code className="mr-1">X</code> button.
           </CardDescription>
           <CardDescription>
-            Remove all objects by holding <code className="mr-1">SHIFT</code> and clicking the{" "}
-            <code className="mr-1">X</code> button.
+            Remove all objects by holding <code className="mr-1">SHIFT</code>{" "}
+            and clicking the <code className="mr-1">X</code> button.
           </CardDescription>
         </CardContent>
       </Card>

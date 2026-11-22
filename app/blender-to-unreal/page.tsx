@@ -1,5 +1,18 @@
-import { Card, CardContent, CardDescription, CardFooter, CardHeader, CardTitle } from "@/components/ui/card";
-import { Carousel, CarouselContent, CarouselItem, CarouselNext, CarouselPrevious } from "@/components/ui/carousel";
+import {
+  Card,
+  CardContent,
+  CardDescription,
+  CardFooter,
+  CardHeader,
+  CardTitle,
+} from "@/components/ui/card";
+import {
+  Carousel,
+  CarouselContent,
+  CarouselItem,
+  CarouselNext,
+  CarouselPrevious,
+} from "@/components/ui/carousel";
 import { buttonVariants } from "@/components/ui/button";
 import Link from "next/link";
 import Support from "@/components/support";
@@ -41,11 +54,13 @@ export default function BlendertoUnrealPage() {
         </CardHeader>
         <CardContent>
           <CardDescription>
-            Blender-to-Unreal is a Blender addon that exports objects, animations, collisions, sockets, and LODs to
-            Unreal Engine. It is designed to be simple and easy to use. You can export your models to Unreal Engine with
-            just a few clicks. This addon is perfect for game developers, architects, and 3D artists who want to export
-            their models to Unreal Engine. Get Blender-to-Unreal today and start exporting your models to Unreal Engine
-            with ease!
+            Blender-to-Unreal is a Blender addon that exports objects,
+            animations, collisions, sockets, and LODs to Unreal Engine. It is
+            designed to be simple and easy to use. You can export your models to
+            Unreal Engine with just a few clicks. This addon is perfect for game
+            developers, architects, and 3D artists who want to export their
+            models to Unreal Engine. Get Blender-to-Unreal today and start
+            exporting your models to Unreal Engine with ease!
           </CardDescription>
         </CardContent>
         {showCoupon && <Coupon />}
@@ -77,7 +92,10 @@ export default function BlendertoUnrealPage() {
         </CardContent>
         <CardHeader>
           <CardTitle>Box</CardTitle>
-          <CardDescription>Box collision will create based on the bounding box of the selection.</CardDescription>
+          <CardDescription>
+            Box collision will create based on the bounding box of the
+            selection.
+          </CardDescription>
         </CardHeader>
         <CardContent>
           <Carousel>
@@ -120,7 +138,8 @@ export default function BlendertoUnrealPage() {
         <CardHeader>
           <CardTitle>Capsule</CardTitle>
           <CardDescription>
-            Capsule collision will create based on the bounding box and the depth of the selection.
+            Capsule collision will create based on the bounding box and the
+            depth of the selection.
           </CardDescription>
         </CardHeader>
         <CardContent>
@@ -163,7 +182,10 @@ export default function BlendertoUnrealPage() {
         </CardContent>
         <CardHeader>
           <CardTitle>Sphere</CardTitle>
-          <CardDescription>Sphere collision will create based on the bounding box of the selection.</CardDescription>
+          <CardDescription>
+            Sphere collision will create based on the bounding box of the
+            selection.
+          </CardDescription>
         </CardHeader>
         <CardContent>
           <Carousel>
@@ -206,7 +228,8 @@ export default function BlendertoUnrealPage() {
         <CardHeader>
           <CardTitle>Cylinder</CardTitle>
           <CardDescription>
-            Cylinder collision will create based on the bounding box and the depth of the selection.
+            Cylinder collision will create based on the bounding box and the
+            depth of the selection.
           </CardDescription>
         </CardHeader>
         <CardContent>
@@ -239,7 +262,9 @@ export default function BlendertoUnrealPage() {
         </CardContent>
         <CardHeader>
           <CardTitle>Convex</CardTitle>
-          <CardDescription>Convex collision will create based on the selection.</CardDescription>
+          <CardDescription>
+            Convex collision will create based on the selection.
+          </CardDescription>
         </CardHeader>
         <CardContent>
           <Carousel>
@@ -307,7 +332,9 @@ export default function BlendertoUnrealPage() {
         </CardContent>
         <CardHeader>
           <CardTitle>Mesh</CardTitle>
-          <CardDescription>Mesh socket will create in the 3d cursor location.</CardDescription>
+          <CardDescription>
+            Mesh socket will create in the 3d cursor location.
+          </CardDescription>
         </CardHeader>
         <CardContent>
           <Carousel>
@@ -365,7 +392,9 @@ export default function BlendertoUnrealPage() {
         </CardContent>
         <CardHeader>
           <CardTitle>Create</CardTitle>
-          <CardDescription>Create LODs for the selected objects.</CardDescription>
+          <CardDescription>
+            Create LODs for the selected objects.
+          </CardDescription>
         </CardHeader>
         <CardContent>
           <Image
@@ -379,7 +408,9 @@ export default function BlendertoUnrealPage() {
         </CardContent>
         <CardHeader>
           <CardTitle>Update</CardTitle>
-          <CardDescription>Update LODs for the selected objects.</CardDescription>
+          <CardDescription>
+            Update LODs for the selected objects.
+          </CardDescription>
         </CardHeader>
         <CardContent>
           <Image
@@ -410,7 +441,9 @@ export default function BlendertoUnrealPage() {
       <Card id="rename-tool">
         <CardHeader>
           <CardTitle>Rename Tool</CardTitle>
-          <CardDescription>Rename objects and its Collisions and LODs.</CardDescription>
+          <CardDescription>
+            Rename objects and its Collisions and LODs.
+          </CardDescription>
         </CardHeader>
         <CardContent>
           <Image
@@ -428,11 +461,15 @@ export default function BlendertoUnrealPage() {
         <CardHeader>
           <CardTitle>Vehicle Rigging</CardTitle>
           <CardDescription>
-            You need a vehicle body and wheels named '<span>Wheel</span>' parented to it. You can load them manually if
-            the names don't match, or use the <span>Load Vehicle Wheels</span> operator. Once loaded, just press the{" "}
-            <span>Rig</span> operator. The bones will be added to the object's origin.
+            You need a vehicle body and wheels named '<span>Wheel</span>'
+            parented to it. You can load them manually if the names don't match,
+            or use the <span>Load Vehicle Wheels</span> operator. Once loaded,
+            just press the <span>Rig</span> operator. The bones will be added to
+            the object's origin.
           </CardDescription>
-          <CardDescription>Note: The vehicle body needs to be facing in the +X axis.</CardDescription>
+          <CardDescription>
+            Note: The vehicle body needs to be facing in the +X axis.
+          </CardDescription>
         </CardHeader>
         <CardContent>
           <Image
@@ -449,7 +486,9 @@ export default function BlendertoUnrealPage() {
       <Card id="export">
         <CardHeader>
           <CardTitle>Export</CardTitle>
-          <CardDescription>Export objects and collections to Unreal or Disk.</CardDescription>
+          <CardDescription>
+            Export objects and collections to Unreal or Disk.
+          </CardDescription>
           <CardDescription>
             - Add a folder path.<br></br>- Select the objects or collections.
             <br></br>- Hit export.

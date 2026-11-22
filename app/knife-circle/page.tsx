@@ -1,5 +1,19 @@
-import { Card, CardContent, CardDescription, CardFooter, CardHeader, CardTitle } from "@/components/ui/card";
-import { Table, TableBody, TableCaption, TableCell, TableHead, TableHeader, TableRow } from "@/components/ui/table";
+import {
+  Card,
+  CardContent,
+  CardDescription,
+  CardFooter,
+  CardHeader,
+  CardTitle,
+} from "@/components/ui/card";
+import {
+  Table,
+  TableBody,
+  TableCell,
+  TableHead,
+  TableHeader,
+  TableRow,
+} from "@/components/ui/table";
 import { buttonVariants } from "@/components/ui/button";
 import Link from "next/link";
 import Support from "@/components/support";
@@ -13,7 +27,8 @@ import { cn } from "@/lib/utils";
 
 export const metadata: Metadata = {
   title: "Knife Circle - Blender Addon",
-  description: "A Blender add-on for projecting precise circular cuts onto mesh objects with real-time preview.",
+  description:
+    "A Blender add-on for projecting precise circular cuts onto mesh objects with real-time preview.",
 };
 
 const features = [
@@ -40,11 +55,14 @@ export default function KnifeCirclePage() {
         </CardHeader>
         <CardContent>
           <CardDescription>
-            Knife Circle is a powerful Blender add-on for projecting precise circular cuts onto mesh objects with a
-            real-time preview. It features GPU-accelerated rendering, interactive radius, star and rotation control and
-            orientation-aware cuts. It works in both Object Mode and Edit Mode - in Edit Mode the tool lives under the{" "}
-            <span className="font-semibold text-primary">Knife</span> tool group in the toolbar. Perfect for creating
-            clean geometric cuts with accuracy and speed.
+            Knife Circle is a powerful Blender add-on for projecting precise
+            circular cuts onto mesh objects with a real-time preview. It
+            features GPU-accelerated rendering, interactive radius, star and
+            rotation control and orientation-aware cuts. It works in both Object
+            Mode and Edit Mode - in Edit Mode the tool lives under the{" "}
+            <span className="font-semibold text-primary">Knife</span> tool group
+            in the toolbar. Perfect for creating clean geometric cuts with
+            accuracy and speed.
           </CardDescription>
         </CardContent>
         {showCoupon && <Coupon />}
@@ -67,21 +85,28 @@ export default function KnifeCirclePage() {
         <CardContent className="text-muted-foreground">
           <ol className="list-decimal list-inside space-y-2">
             <li>
-              <span className="font-semibold text-primary">Select</span> one or more mesh objects
+              <span className="font-semibold text-primary">Select</span> one or
+              more mesh objects
             </li>
             <li>
-              <span className="font-semibold text-primary">Activate</span> the Circle Knife tool from the toolbar. In
-              Edit Mode it is found under the <span className="font-semibold text-primary">Knife</span> tool group
+              <span className="font-semibold text-primary">Activate</span> the
+              Circle Knife tool from the toolbar. In Edit Mode it is found under
+              the <span className="font-semibold text-primary">Knife</span> tool
+              group
             </li>
             <li>
-              <span className="font-semibold text-primary">Click</span> to place the circle center
+              <span className="font-semibold text-primary">Click</span> to place
+              the circle center
             </li>
             <li>
-              <span className="font-semibold text-primary">Move</span> the mouse to adjust radius
+              <span className="font-semibold text-primary">Move</span> the mouse
+              to adjust radius
             </li>
             <li>
-              <span className="font-semibold text-primary">Confirm</span> with Left Click or{" "}
-              <span className="font-semibold text-primary">Cancel</span> with Right Click/ESC
+              <span className="font-semibold text-primary">Confirm</span> with
+              Left Click or{" "}
+              <span className="font-semibold text-primary">Cancel</span> with
+              Right Click/ESC
             </li>
           </ol>
         </CardContent>
@@ -90,7 +115,9 @@ export default function KnifeCirclePage() {
       <Card id="controls">
         <CardHeader>
           <CardTitle>Controls</CardTitle>
-          <CardDescription>What inputs does Knife Circle respond to?</CardDescription>
+          <CardDescription>
+            What inputs does Knife Circle respond to?
+          </CardDescription>
         </CardHeader>
         <CardContent>
           <Table>
@@ -266,7 +293,8 @@ export default function KnifeCirclePage() {
         <CardHeader>
           <CardTitle>Interactive Control</CardTitle>
           <CardDescription>
-            Click to set the circle center, then move the mouse to dynamically adjust the radius with real-time preview.
+            Click to set the circle center, then move the mouse to dynamically
+            adjust the radius with real-time preview.
           </CardDescription>
         </CardHeader>
         <CardContent>
@@ -286,8 +314,9 @@ export default function KnifeCirclePage() {
         <CardHeader>
           <CardTitle>Fixed / Freeform Mode</CardTitle>
           <CardDescription>
-            Toggle between Fixed mode (click to set center, move to adjust radius) and Freeform mode (click and drag to
-            define both center and radius simultaneously) using the <code>F</code> key.
+            Toggle between Fixed mode (click to set center, move to adjust
+            radius) and Freeform mode (click and drag to define both center and
+            radius simultaneously) using the <code>F</code> key.
           </CardDescription>
         </CardHeader>
         <CardContent>
@@ -305,20 +334,24 @@ export default function KnifeCirclePage() {
       <Card id="orientation">
         <CardHeader>
           <CardTitle>Orientation</CardTitle>
-          <CardDescription>Cut on a view-aligned plane or on the global axes.</CardDescription>
+          <CardDescription>
+            Cut on a view-aligned plane or on the global axes.
+          </CardDescription>
         </CardHeader>
         <CardContent>
           <CardDescription>
-            Press <code>O</code> to cycle the projection plane - <strong>View</strong> (screen-aligned),{" "}
-            <strong>Normal</strong> (the surface the center was placed on) and the global <strong>X</strong>,{" "}
+            Press <code>O</code> to cycle the projection plane -{" "}
+            <strong>View</strong> (screen-aligned), <strong>Normal</strong> (the
+            surface the center was placed on) and the global <strong>X</strong>,{" "}
             <strong>Y</strong> and <strong>Z</strong> axes.
           </CardDescription>
         </CardContent>
         <CardContent>
           <CardDescription>
-            Fixed planes are cut <strong>parallel to their normal</strong>, so the result is a true circle (or a clean
-            prism through the mesh) no matter how the viewport is rotated. View orientation keeps Blender&apos;s
-            perspective projection from the current view.
+            Fixed planes are cut <strong>parallel to their normal</strong>, so
+            the result is a true circle (or a clean prism through the mesh) no
+            matter how the viewport is rotated. View orientation keeps
+            Blender&apos;s perspective projection from the current view.
           </CardDescription>
         </CardContent>
         <CardContent>
@@ -336,12 +369,15 @@ export default function KnifeCirclePage() {
       <Card id="star-mode">
         <CardHeader>
           <CardTitle>Star Mode</CardTitle>
-          <CardDescription>Create stars with adjustable inner radius.</CardDescription>
+          <CardDescription>
+            Create stars with adjustable inner radius.
+          </CardDescription>
         </CardHeader>
         <CardContent>
           <CardDescription>
-            Press <code>P</code> for star mode and hold <code>I</code> while moving the mouse to set the inner radius.
-            Star shapes start at 5 segments.
+            Press <code>P</code> for star mode and hold <code>I</code> while
+            moving the mouse to set the inner radius. Star shapes start at 5
+            segments.
           </CardDescription>
         </CardContent>
         <CardContent>
@@ -359,11 +395,14 @@ export default function KnifeCirclePage() {
       <Card id="shape-rotation">
         <CardHeader>
           <CardTitle>Shape Rotation</CardTitle>
-          <CardDescription>Rotate the shape around its center before cutting.</CardDescription>
+          <CardDescription>
+            Rotate the shape around its center before cutting.
+          </CardDescription>
         </CardHeader>
         <CardContent>
           <CardDescription>
-            Hold <code>R</code> and move the mouse to rotate the shape around its center before confirming.
+            Hold <code>R</code> and move the mouse to rotate the shape around
+            its center before confirming.
           </CardDescription>
         </CardContent>
         <CardContent>
@@ -382,8 +421,9 @@ export default function KnifeCirclePage() {
         <CardHeader>
           <CardTitle>Quick Shapes</CardTitle>
           <CardDescription>
-            Instantly switch between common shapes with a single keypress - <code>T</code> for Triangle (3 segments),{" "}
-            <code>S</code> for Square (4 segments), <code>C</code> for Circle (32 segments).
+            Instantly switch between common shapes with a single keypress -{" "}
+            <code>T</code> for Triangle (3 segments), <code>S</code> for Square
+            (4 segments), <code>C</code> for Circle (32 segments).
           </CardDescription>
         </CardHeader>
         <CardContent>
@@ -401,7 +441,10 @@ export default function KnifeCirclePage() {
       <Card id="adjustable-segments">
         <CardHeader>
           <CardTitle>Adjustable Segments</CardTitle>
-          <CardDescription>Modify the number of segments on-the-fly using the mouse scroll wheel.</CardDescription>
+          <CardDescription>
+            Modify the number of segments on-the-fly using the mouse scroll
+            wheel.
+          </CardDescription>
         </CardHeader>
         <CardContent>
           <Image
@@ -419,8 +462,8 @@ export default function KnifeCirclePage() {
         <CardHeader>
           <CardTitle>Numeric Input</CardTitle>
           <CardDescription>
-            Type exact radius values for precise cuts. Start the tool, type a value like <code>75.5</code>, and press
-            Enter to apply.
+            Type exact radius values for precise cuts. Start the tool, type a
+            value like <code>75.5</code>, and press Enter to apply.
           </CardDescription>
         </CardHeader>
         <CardContent>
@@ -439,9 +482,11 @@ export default function KnifeCirclePage() {
         <CardHeader>
           <CardTitle>Cut Through</CardTitle>
           <CardDescription>
-            Toggle between two modes with the <code>X</code> key - Blue preview cuts only the visible faces, Red preview
-            cuts through the entire mesh. With a fixed orientation, the near-only mode stops the cut at the first
-            surface while through mode sweeps a clean prism across the mesh.
+            Toggle between two modes with the <code>X</code> key - Blue preview
+            cuts only the visible faces, Red preview cuts through the entire
+            mesh. With a fixed orientation, the near-only mode stops the cut at
+            the first surface while through mode sweeps a clean prism across the
+            mesh.
           </CardDescription>
         </CardHeader>
         <CardContent>
@@ -460,10 +505,11 @@ export default function KnifeCirclePage() {
         <CardHeader>
           <CardTitle>Edit Mode</CardTitle>
           <CardDescription>
-            Knife Circle is available directly in Edit Mode, grouped under the built-in{" "}
-            <span className="font-semibold text-primary">Knife</span> tool in the toolbar. Open the Knife tool group and
-            pick <span className="font-semibold text-primary">Knife Circle</span> to cut the selected mesh without
-            leaving Edit Mode.
+            Knife Circle is available directly in Edit Mode, grouped under the
+            built-in <span className="font-semibold text-primary">Knife</span>{" "}
+            tool in the toolbar. Open the Knife tool group and pick{" "}
+            <span className="font-semibold text-primary">Knife Circle</span> to
+            cut the selected mesh without leaving Edit Mode.
           </CardDescription>
         </CardHeader>
         <CardContent>

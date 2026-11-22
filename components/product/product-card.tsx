@@ -46,7 +46,10 @@ export default function ProductCard({
             className="object-cover transition-all hover:scale-105"
           />
           {isSale && (
-            <Badge variant="default" className="absolute top-1 -right-1 shadow-md">
+            <Badge
+              variant="default"
+              className="absolute top-1 -right-1 shadow-md"
+            >
               Sale {salePercentage}%
             </Badge>
           )}
@@ -62,7 +65,9 @@ export default function ProductCard({
             <div className="flex items-center space-x-2">
               {isSale ? (
                 <>
-                  <h3 className="text-muted-foreground line-through">{price}</h3>
+                  <h3 className="text-muted-foreground line-through">
+                    {price}
+                  </h3>
                   <h3>{salePrice}</h3>
                 </>
               ) : (

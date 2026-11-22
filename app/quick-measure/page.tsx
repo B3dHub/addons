@@ -1,5 +1,20 @@
-import { Card, CardContent, CardDescription, CardFooter, CardHeader, CardTitle } from "@/components/ui/card";
-import { Table, TableBody, TableCaption, TableCell, TableHead, TableHeader, TableRow } from "@/components/ui/table";
+import {
+  Card,
+  CardContent,
+  CardDescription,
+  CardFooter,
+  CardHeader,
+  CardTitle,
+} from "@/components/ui/card";
+import {
+  Table,
+  TableBody,
+  TableCaption,
+  TableCell,
+  TableHead,
+  TableHeader,
+  TableRow,
+} from "@/components/ui/table";
 import { buttonVariants } from "@/components/ui/button";
 import Link from "next/link";
 import Support from "@/components/support";
@@ -44,10 +59,13 @@ export default function QuickMeasurePage() {
         </CardHeader>
         <CardContent>
           <CardDescription>
-            Quick Measure is an incredibly intuitive yet powerful addon that empowers you to measure an object's length
-            in any mode effortlessly. It supports multiple measurements, both with and without snap, and even offers the
-            ability to save measurements. This addon is an essential tool for any 3D artist, architect, or game
-            developer, promising to make your measuring process more efficient and streamlined.
+            Quick Measure is an incredibly intuitive yet powerful addon that
+            empowers you to measure an object's length in any mode effortlessly.
+            It supports multiple measurements, both with and without snap, and
+            even offers the ability to save measurements. This addon is an
+            essential tool for any 3D artist, architect, or game developer,
+            promising to make your measuring process more efficient and
+            streamlined.
           </CardDescription>
         </CardContent>
         {showCoupon && <Coupon />}
@@ -104,7 +122,9 @@ export default function QuickMeasurePage() {
                   <code className="mr-1">CTRL</code>
                   <code className="mr-1">CLICK-CLICK</code>
                 </TableCell>
-                <TableCell>Multiple measurements with snap and without saving.</TableCell>
+                <TableCell>
+                  Multiple measurements with snap and without saving.
+                </TableCell>
               </TableRow>
               <TableRow>
                 <TableCell className="font-medium">
@@ -138,7 +158,9 @@ export default function QuickMeasurePage() {
                   <code className="mr-1">CTRL</code>
                   <code className="mr-1">CLICK-CLICK</code>
                 </TableCell>
-                <TableCell>Multiple measurements with snap and saving.</TableCell>
+                <TableCell>
+                  Multiple measurements with snap and saving.
+                </TableCell>
               </TableRow>
               <TableRow>
                 <TableCell className="font-medium">
@@ -179,8 +201,8 @@ export default function QuickMeasurePage() {
               </TableRow>
             </TableBody>
             <TableCaption>
-              <span>Left</span> and <span>Right</span> mouse operations are swapped in <span>Edit Mode</span> to prevent
-              keymap conflicts.
+              <span>Left</span> and <span>Right</span> mouse operations are
+              swapped in <span>Edit Mode</span> to prevent keymap conflicts.
             </TableCaption>
           </Table>
         </CardContent>
@@ -190,8 +212,10 @@ export default function QuickMeasurePage() {
         <CardHeader>
           <CardTitle>Quick Measurements</CardTitle>
           <CardDescription>
-            You can measure the length of an object by holding <code className="mr-1">ALT</code> and dragging the{" "}
-            <code className="mr-1">LEFT MOUSE BUTTON (LMB)</code>, but this action won't save the measurement.
+            You can measure the length of an object by holding{" "}
+            <code className="mr-1">ALT</code> and dragging the{" "}
+            <code className="mr-1">LEFT MOUSE BUTTON (LMB)</code>, but this
+            action won't save the measurement.
           </CardDescription>
         </CardHeader>
         <CardContent>
@@ -207,7 +231,8 @@ export default function QuickMeasurePage() {
         </CardContent>
         <CardContent>
           <CardDescription>
-            To make multiple measurements without saving them, hold <code className="mr-1">ALT</code> and click the{" "}
+            To make multiple measurements without saving them, hold{" "}
+            <code className="mr-1">ALT</code> and click the{" "}
             <code className="mr-1">LEFT MOUSE BUTTON (LMB)</code>.
           </CardDescription>
         </CardContent>
@@ -227,9 +252,11 @@ export default function QuickMeasurePage() {
         <CardHeader>
           <CardTitle>Saved Measurements</CardTitle>
           <CardDescription>
-            You can measure the length of an object by holding <code className="mr-1">SHIFT</code>
-            <code className="mr-1">ALT</code>, then dragging the <code className="mr-1">LEFT MOUSE BUTTON (LMB)</code>{" "}
-            This action will save the measurement.
+            You can measure the length of an object by holding{" "}
+            <code className="mr-1">SHIFT</code>
+            <code className="mr-1">ALT</code>, then dragging the{" "}
+            <code className="mr-1">LEFT MOUSE BUTTON (LMB)</code> This action
+            will save the measurement.
           </CardDescription>
         </CardHeader>
         <CardContent>
@@ -244,8 +271,10 @@ export default function QuickMeasurePage() {
         </CardContent>
         <CardContent>
           <CardDescription>
-            To make multiple measurements and save them, hold <code className="mr-1">SHIFT</code>
-            <code className="mr-1">ALT</code>, then click the <code className="mr-1">LEFT MOUSE BUTTON (LMB)</code>
+            To make multiple measurements and save them, hold{" "}
+            <code className="mr-1">SHIFT</code>
+            <code className="mr-1">ALT</code>, then click the{" "}
+            <code className="mr-1">LEFT MOUSE BUTTON (LMB)</code>
           </CardDescription>
         </CardContent>
         <CardContent>
@@ -265,8 +294,10 @@ export default function QuickMeasurePage() {
           <CardTitle>Wall Thickness & Copy Value</CardTitle>
           <CardDescription>
             You can edit the wall thickness <code className="mr-1">SHIFT</code>
-            <code className="mr-1">CLICK-DRAG</code> of the selected measurements. <code className="mr-1">ALT</code>
-            <code className="mr-1">C</code> to copy the selected measurement value.
+            <code className="mr-1">CLICK-DRAG</code> of the selected
+            measurements. <code className="mr-1">ALT</code>
+            <code className="mr-1">C</code> to copy the selected measurement
+            value.
           </CardDescription>
         </CardHeader>
         <CardContent>
@@ -284,7 +315,9 @@ export default function QuickMeasurePage() {
       <Card id="select-measurements">
         <CardHeader>
           <CardTitle>Select Measurements</CardTitle>
-          <CardDescription>You can select the measurements in the viewport.</CardDescription>
+          <CardDescription>
+            You can select the measurements in the viewport.
+          </CardDescription>
         </CardHeader>
         <CardContent>
           <Image
@@ -302,7 +335,8 @@ export default function QuickMeasurePage() {
         <CardHeader>
           <CardTitle>Remove Measurements</CardTitle>
           <CardDescription>
-            You can remove the selected measurements with <code className="mr-1">ALT</code>
+            You can remove the selected measurements with{" "}
+            <code className="mr-1">ALT</code>
             <code className="mr-1">X</code>
           </CardDescription>
         </CardHeader>
@@ -322,7 +356,8 @@ export default function QuickMeasurePage() {
         <CardHeader>
           <CardTitle>Separate Measurements</CardTitle>
           <CardDescription>
-            You can separate the joined measurement points by holding <code className="mr-1">ALT</code>.
+            You can separate the joined measurement points by holding{" "}
+            <code className="mr-1">ALT</code>.
           </CardDescription>
         </CardHeader>
         <CardContent>
@@ -341,7 +376,8 @@ export default function QuickMeasurePage() {
         <CardHeader>
           <CardTitle>Join Measurements</CardTitle>
           <CardDescription>
-            You can join the separate measurement points only when both measurement points are in the same position.
+            You can join the separate measurement points only when both
+            measurement points are in the same position.
           </CardDescription>
         </CardHeader>
         <CardContent>
@@ -360,7 +396,8 @@ export default function QuickMeasurePage() {
         <CardHeader>
           <CardTitle>Axis Restriction</CardTitle>
           <CardDescription>
-            You can restrict the axis while moving the measurement points using <code className="mr-1">X</code>
+            You can restrict the axis while moving the measurement points using{" "}
+            <code className="mr-1">X</code>
             <code className="mr-1">Y</code>
             <code className="mr-1">Z</code>
           </CardDescription>
@@ -380,7 +417,9 @@ export default function QuickMeasurePage() {
       <Card id="measure-angle">
         <CardHeader>
           <CardTitle>Measure Angle</CardTitle>
-          <CardDescription>You can measure the angle similar to default Blender.</CardDescription>
+          <CardDescription>
+            You can measure the angle similar to default Blender.
+          </CardDescription>
         </CardHeader>
         <CardContent>
           <Image
@@ -397,7 +436,9 @@ export default function QuickMeasurePage() {
       <Card id="lock-to-vertices">
         <CardHeader>
           <CardTitle>Lock to Vertices</CardTitle>
-          <CardDescription>You can lock the measurement points to object vertices.</CardDescription>
+          <CardDescription>
+            You can lock the measurement points to object vertices.
+          </CardDescription>
         </CardHeader>
         <CardContent>
           <Image
@@ -430,7 +471,8 @@ export default function QuickMeasurePage() {
         <CardHeader>
           <CardTitle>Blender Units Compatible</CardTitle>
           <CardDescription>
-            It's compatible with Blender units by default. You can override this in the preferences.
+            It's compatible with Blender units by default. You can override this
+            in the preferences.
           </CardDescription>
         </CardHeader>
         <CardContent>

@@ -1,5 +1,18 @@
-import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
-import { Table, TableBody, TableCell, TableHead, TableHeader, TableRow } from "@/components/ui/table";
+import {
+  Card,
+  CardContent,
+  CardDescription,
+  CardHeader,
+  CardTitle,
+} from "@/components/ui/card";
+import {
+  Table,
+  TableBody,
+  TableCell,
+  TableHead,
+  TableHeader,
+  TableRow,
+} from "@/components/ui/table";
 import { Metadata } from "next";
 
 export const metadata: Metadata = {
@@ -13,24 +26,29 @@ export default function OnScreenKeyDocsPage() {
       <Card>
         <CardHeader>
           <CardTitle>Installation</CardTitle>
-          <CardDescription>How to install Fab Bridge?</CardDescription>
+          <CardDescription>How to install On-Screen Key?</CardDescription>
         </CardHeader>
         <CardContent>
-          <CardDescription>
-            Go to <span className="text-primary">Edit &gt; Preferences</span> then to the{" "}
-            <span className="text-primary">Add-ons</span> tab. Click <span className="text-primary">Install</span>.
-          </CardDescription>
-        </CardContent>
-        <CardContent>
-          <CardDescription>
-            Choose the downloaded zip and click <span className="text-primary">Install Add-on</span>.
-          </CardDescription>
-        </CardContent>
-        <CardContent>
-          <CardDescription>
-            After the installation is complete it will show up in the add-on list. Enable the add-on by ticking the
-            checkbox.
-          </CardDescription>
+          <ol className="list-decimal space-y-2 pl-5 text-sm text-muted-foreground">
+            <li>
+              Go to <span className="text-primary">Edit &gt; Preferences</span>{" "}
+              then to the <span className="text-primary">Add-ons</span> tab.
+              Click <span className="text-primary">Install</span>.
+            </li>
+            <li>
+              Choose the downloaded zip and click{" "}
+              <span className="text-primary">Install Add-on</span>.
+            </li>
+            <li>
+              After the installation is complete it will show up in the add-on
+              list. Enable the add-on by ticking the checkbox.
+            </li>
+            <li>
+              On Blender <span className="text-primary">4.2 or newer</span>, you
+              can also install by dragging and dropping the downloaded zip onto
+              the Blender window.
+            </li>
+          </ol>
         </CardContent>
       </Card>
 
@@ -41,17 +59,37 @@ export default function OnScreenKeyDocsPage() {
         </CardHeader>
         <CardContent>
           <CardDescription>
-            Toggle the overlay from any supported editor&apos;s overlay panel, from the{" "}
-            <span className="text-primary">3D View &gt; Sidebar (N) &gt; View</span> tab, or with the keyboard shortcut{" "}
-            <span className="text-primary">Shift+Alt+C</span> (configurable in the add-on preferences). When the toggle
-            is left on, the overlay starts automatically the next time Blender launches.
+            Toggle the overlay from any supported editor&apos;s overlay panel,
+            from the{" "}
+            <span className="text-primary">
+              3D View &gt; Sidebar (N) &gt; View
+            </span>{" "}
+            tab, or with the keyboard shortcut{" "}
+            <span className="text-primary">Shift+Alt+C</span> (configurable in
+            the add-on preferences). When the toggle is left on, the overlay
+            starts automatically the next time Blender launches.
           </CardDescription>
         </CardContent>
         <CardContent>
           <CardDescription>
             Enable it from the guides overlay with{" "}
-            <span className="text-primary">3D View &gt; Overlays &gt; Guides &gt; On-Screen Key</span>, or from each
-            editor&apos;s own overlay dropdown — the overlay is drawn per editor region.
+            <span className="text-primary">
+              3D View &gt; Overlays &gt; Guides &gt; On-Screen Key
+            </span>
+            , or from each editor&apos;s own overlay dropdown — the overlay is
+            drawn per editor region.
+          </CardDescription>
+        </CardContent>
+        <CardContent>
+          <CardDescription>
+            From scripts (also works in background mode), call{" "}
+            <code className="text-foreground">bpy.ops.osk.toggle()</code>.
+          </CardDescription>
+        </CardContent>
+        <CardContent>
+          <CardDescription>
+            The overlay is BUI aware: it lifts above a running BUI overlay and
+            the native asset shelf instead of overlapping them.
           </CardDescription>
         </CardContent>
       </Card>
@@ -67,31 +105,45 @@ export default function OnScreenKeyDocsPage() {
               <TableRow>
                 <TableCell className="font-medium">Keys</TableCell>
                 <TableCell>
-                  Letters, digits, F1–F24, numpad, punctuation, arrow and navigation keys, modifiers and media keys
+                  Letters, digits, F1–F24, numpad, punctuation, arrow and
+                  navigation keys, modifiers and media keys
                 </TableCell>
               </TableRow>
               <TableRow>
                 <TableCell className="font-medium">Mouse</TableCell>
                 <TableCell>
-                  Left, middle and right buttons with click, drag and double-click variants, plus extra buttons 4–7
+                  Left, middle and right buttons with click, drag and
+                  double-click variants, plus extra buttons 4–7
                 </TableCell>
               </TableRow>
               <TableRow>
                 <TableCell className="font-medium">Scroll</TableCell>
-                <TableCell>Wheel up and down; rapid scrolls in one direction group into a single entry</TableCell>
+                <TableCell>
+                  Wheel up and down; rapid scrolls in one direction group into a
+                  single entry
+                </TableCell>
               </TableRow>
               <TableRow>
                 <TableCell className="font-medium">Other devices</TableCell>
-                <TableCell>Trackpad gestures (pan, rotate, zoom) and NDOF devices</TableCell>
+                <TableCell>
+                  Trackpad gestures (pan, rotate, zoom) and NDOF devices
+                </TableCell>
               </TableRow>
             </TableBody>
           </Table>
         </CardContent>
         <CardContent>
           <CardDescription>
-            Held mouse buttons stay lit while pressed, and the overlay follows the editor under the mouse so it is
-            always drawn where you are working. Use <span className="text-primary">Reset Overlay</span> to clear the
-            history whenever you switch editors.
+            Held mouse buttons stay lit while pressed, and the overlay follows
+            the editor under the mouse so it is always drawn where you are
+            working. Use <span className="text-primary">Reset Overlay</span> to
+            clear the history whenever you switch editors.
+          </CardDescription>
+        </CardContent>
+        <CardContent>
+          <CardDescription>
+            Modifier glyphs match your platform &ndash; Cmd on macOS, Win on
+            Windows &ndash; mirroring Blender&apos;s native rendering.
           </CardDescription>
         </CardContent>
       </Card>
@@ -128,7 +180,10 @@ export default function OnScreenKeyDocsPage() {
       <Card>
         <CardHeader>
           <CardTitle>Settings</CardTitle>
-          <CardDescription>Every option is in the add-on preferences and the sidebar view panel.</CardDescription>
+          <CardDescription>
+            Every option is in the add-on preferences and the sidebar view
+            panel.
+          </CardDescription>
         </CardHeader>
         <CardContent>
           <Table>
@@ -145,11 +200,15 @@ export default function OnScreenKeyDocsPage() {
               </TableRow>
               <TableRow>
                 <TableCell className="font-medium">Scale</TableCell>
-                <TableCell>Sizes the icons, box and margins (1.0–2.0)</TableCell>
+                <TableCell>
+                  Sizes the icons, box and margins (1.0–2.0)
+                </TableCell>
               </TableRow>
               <TableRow>
                 <TableCell className="font-medium">Opacity</TableCell>
-                <TableCell>Opacity of the box, icons and text (0.1–1.0)</TableCell>
+                <TableCell>
+                  Opacity of the box, icons and text (0.1–1.0)
+                </TableCell>
               </TableRow>
               <TableRow>
                 <TableCell className="font-medium">Duration</TableCell>
@@ -157,23 +216,34 @@ export default function OnScreenKeyDocsPage() {
               </TableRow>
               <TableRow>
                 <TableCell className="font-medium">History</TableCell>
-                <TableCell>Number of recent inputs kept in the stack (1–10)</TableCell>
+                <TableCell>
+                  Number of recent inputs kept in the stack (1–10)
+                </TableCell>
               </TableRow>
               <TableRow>
                 <TableCell className="font-medium">Operator Names</TableCell>
-                <TableCell>Show the executed operator after the input, e.g. &quot;X Delete&quot;</TableCell>
+                <TableCell>
+                  Show the executed operator after the input, e.g. &quot;X
+                  Delete&quot;
+                </TableCell>
               </TableRow>
               <TableRow>
                 <TableCell className="font-medium">Reset Overlay</TableCell>
-                <TableCell>Clear the overlay when the active editor changes</TableCell>
+                <TableCell>
+                  Clear the overlay when the active editor changes
+                </TableCell>
               </TableRow>
               <TableRow>
                 <TableCell className="font-medium">Shortcut</TableCell>
-                <TableCell>Keyboard shortcut to toggle the overlay (empty for none)</TableCell>
+                <TableCell>
+                  Keyboard shortcut to toggle the overlay (empty for none)
+                </TableCell>
               </TableRow>
               <TableRow>
                 <TableCell className="font-medium">Use Theme Colors</TableCell>
-                <TableCell>Fill boxes from the theme&apos;s Tool widget colors</TableCell>
+                <TableCell>
+                  Fill boxes from the theme&apos;s Tool widget colors
+                </TableCell>
               </TableRow>
               <TableRow>
                 <TableCell className="font-medium">Inner</TableCell>
@@ -185,10 +255,25 @@ export default function OnScreenKeyDocsPage() {
               </TableRow>
               <TableRow>
                 <TableCell className="font-medium">Text</TableCell>
-                <TableCell>Icon and keycap text tint when theme colors are off</TableCell>
+                <TableCell>
+                  Icon and keycap text tint when theme colors are off
+                </TableCell>
               </TableRow>
             </TableBody>
           </Table>
+        </CardContent>
+      </Card>
+
+      <Card>
+        <CardHeader>
+          <CardTitle>Help &amp; Links</CardTitle>
+          <CardDescription>Where to find more help?</CardDescription>
+        </CardHeader>
+        <CardContent>
+          <CardDescription>
+            A <span className="text-primary">Help</span> subpanel exposes the
+            changelog popup, documentation, bug reporting and store links.
+          </CardDescription>
         </CardContent>
       </Card>
     </div>

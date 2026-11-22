@@ -1,4 +1,11 @@
-import { Card, CardContent, CardDescription, CardFooter, CardHeader, CardTitle } from "@/components/ui/card";
+import {
+  Card,
+  CardContent,
+  CardDescription,
+  CardFooter,
+  CardHeader,
+  CardTitle,
+} from "@/components/ui/card";
 import { buttonVariants } from "@/components/ui/button";
 import Link from "next/link";
 import Support from "@/components/support";
@@ -22,9 +29,15 @@ const features = [
   { label: "Preview Position", href: "#preview-position" },
   { label: "Preview Offset", href: "#preview-offset" },
   { label: "Preview Size", href: "#preview-size" },
-  { label: "Camera Properties in Preview Header", href: "#multiple-camera-preview" },
+  {
+    label: "Camera Properties in Preview Header",
+    href: "#multiple-camera-preview",
+  },
   { label: "Object Hide/Unhide", href: "#object-hide-unhide" },
-  { label: "Composition guides (thirds, center, golden ratio)", href: "#multiple-camera-preview" },
+  {
+    label: "Composition guides (thirds, center, golden ratio)",
+    href: "#multiple-camera-preview",
+  },
 ];
 
 export default function CameraPreviewPage() {
@@ -36,11 +49,14 @@ export default function CameraPreviewPage() {
         </CardHeader>
         <CardContent>
           <CardDescription>
-            The Camera Preview addon is a must-have tool that combines simplicity and power. It allows you to preview
-            your camera view directly in the 3D viewport, eliminating the need to switch to camera view mode. This
-            functionality is similar to the camera preview in Unreal Engine, providing a familiar and intuitive
-            experience. This addon is a game-changer for any 3D artist as it promises to save time and streamline your
-            workflow. Don't miss out on this essential tool that will transform the way you work.
+            The Camera Preview addon is a must-have tool that combines
+            simplicity and power. It allows you to preview your camera view
+            directly in the 3D viewport, eliminating the need to switch to
+            camera view mode. This functionality is similar to the camera
+            preview in Unreal Engine, providing a familiar and intuitive
+            experience. This addon is a game-changer for any 3D artist as it
+            promises to save time and streamline your workflow. Don't miss out
+            on this essential tool that will transform the way you work.
           </CardDescription>
         </CardContent>
         {showCoupon && <Coupon />}
@@ -76,7 +92,9 @@ export default function CameraPreviewPage() {
       <Card id="preview-move-resize">
         <CardHeader>
           <CardTitle>Preview Move & Resize</CardTitle>
-          <CardDescription>Supports moving and resizing camera preview in viewport.</CardDescription>
+          <CardDescription>
+            Supports moving and resizing camera preview in viewport.
+          </CardDescription>
         </CardHeader>
         <CardContent>
           <Image
@@ -93,7 +111,9 @@ export default function CameraPreviewPage() {
       <Card id="preview-position">
         <CardHeader>
           <CardTitle>Preview Position</CardTitle>
-          <CardDescription>Change the position of the camera preview.</CardDescription>
+          <CardDescription>
+            Change the position of the camera preview.
+          </CardDescription>
         </CardHeader>
         <CardContent>
           <Image
@@ -110,7 +130,9 @@ export default function CameraPreviewPage() {
       <Card id="preview-offset">
         <CardHeader>
           <CardTitle>Preview Offset</CardTitle>
-          <CardDescription>Adjust the offset of the camera preview.</CardDescription>
+          <CardDescription>
+            Adjust the offset of the camera preview.
+          </CardDescription>
         </CardHeader>
         <CardContent>
           <Image
@@ -127,7 +149,9 @@ export default function CameraPreviewPage() {
       <Card id="preview-size">
         <CardHeader>
           <CardTitle>Preview Size</CardTitle>
-          <CardDescription>Change the size of the camera preview.</CardDescription>
+          <CardDescription>
+            Change the size of the camera preview.
+          </CardDescription>
         </CardHeader>
         <CardContent>
           <Image
@@ -145,7 +169,8 @@ export default function CameraPreviewPage() {
         <CardHeader>
           <CardTitle>Object Hide/Unhide</CardTitle>
           <CardDescription>
-            Hide or unhide objects from the camera preview using the operator in the object context menu.
+            Hide or unhide objects from the camera preview using the operator in
+            the object context menu.
           </CardDescription>
         </CardHeader>
         <CardContent>
@@ -169,7 +194,9 @@ export default function CameraPreviewPage() {
           <CardDescription>
             <span>Rendered</span> mode in <span>Cycles</span> is not supported.
           </CardDescription>
-          <CardDescription>Background images in the camera is not supported.</CardDescription>
+          <CardDescription>
+            Background images in the camera is not supported.
+          </CardDescription>
         </CardContent>
       </Card>
 

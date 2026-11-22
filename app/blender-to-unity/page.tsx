@@ -1,5 +1,18 @@
-import { Card, CardContent, CardDescription, CardFooter, CardHeader, CardTitle } from "@/components/ui/card";
-import { Carousel, CarouselContent, CarouselItem, CarouselNext, CarouselPrevious } from "@/components/ui/carousel";
+import {
+  Card,
+  CardContent,
+  CardDescription,
+  CardFooter,
+  CardHeader,
+  CardTitle,
+} from "@/components/ui/card";
+import {
+  Carousel,
+  CarouselContent,
+  CarouselItem,
+  CarouselNext,
+  CarouselPrevious,
+} from "@/components/ui/carousel";
 import { buttonVariants } from "@/components/ui/button";
 import Link from "next/link";
 import Support from "@/components/support";
@@ -39,10 +52,13 @@ export default function BlendertoUnityPage() {
         </CardHeader>
         <CardContent>
           <CardDescription>
-            Blender-to-Unity is a Blender addon that exports objects, animations, colliders, and LODs to Unity Engine.
-            It is designed to be simple and easy to use. You can export your models to Unity with just a few clicks.
-            This addon is perfect for game developers, architects, and 3D artists who want to export their models to
-            Unity Engine. Get Blender-to-Unity today and start exporting your models to Unity with ease!
+            Blender-to-Unity is a Blender addon that exports objects,
+            animations, colliders, and LODs to Unity Engine. It is designed to
+            be simple and easy to use. You can export your models to Unity with
+            just a few clicks. This addon is perfect for game developers,
+            architects, and 3D artists who want to export their models to Unity
+            Engine. Get Blender-to-Unity today and start exporting your models
+            to Unity with ease!
           </CardDescription>
         </CardContent>
         {showCoupon && <Coupon />}
@@ -63,11 +79,20 @@ export default function BlendertoUnityPage() {
           <CardDescription>Add auto and custom collider.</CardDescription>
         </CardHeader>
         <CardContent>
-          <Image className="rounded-lg" src="/addons/images/blender-to-unity/colliders.png" alt="Collider types panel in addon interface" width={256} height={256} loading="eager" />
+          <Image
+            className="rounded-lg"
+            src="/addons/images/blender-to-unity/colliders.png"
+            alt="Collider types panel in addon interface"
+            width={256}
+            height={256}
+            loading="eager"
+          />
         </CardContent>
         <CardHeader>
           <CardTitle>Box</CardTitle>
-          <CardDescription>Box collider will create based on the bounding box of the selection.</CardDescription>
+          <CardDescription>
+            Box collider will create based on the bounding box of the selection.
+          </CardDescription>
         </CardHeader>
         <CardContent>
           <Carousel>
@@ -110,7 +135,8 @@ export default function BlendertoUnityPage() {
         <CardHeader>
           <CardTitle>Capsule</CardTitle>
           <CardDescription>
-            Capsule collider will create based on the bounding box and the depth of the selection.
+            Capsule collider will create based on the bounding box and the depth
+            of the selection.
           </CardDescription>
         </CardHeader>
         <CardContent>
@@ -153,7 +179,10 @@ export default function BlendertoUnityPage() {
         </CardContent>
         <CardHeader>
           <CardTitle>Sphere</CardTitle>
-          <CardDescription>Sphere collider will create based on the bounding box of the selection.</CardDescription>
+          <CardDescription>
+            Sphere collider will create based on the bounding box of the
+            selection.
+          </CardDescription>
         </CardHeader>
         <CardContent>
           <Carousel>
@@ -196,7 +225,8 @@ export default function BlendertoUnityPage() {
         <CardHeader>
           <CardTitle>Cylinder</CardTitle>
           <CardDescription>
-            Cylinder collider will create based on the bounding box and the depth of the selection.
+            Cylinder collider will create based on the bounding box and the
+            depth of the selection.
           </CardDescription>
         </CardHeader>
         <CardContent>
@@ -229,7 +259,9 @@ export default function BlendertoUnityPage() {
         </CardContent>
         <CardHeader>
           <CardTitle>Convex</CardTitle>
-          <CardDescription>Convex collider will create based on the selection.</CardDescription>
+          <CardDescription>
+            Convex collider will create based on the selection.
+          </CardDescription>
         </CardHeader>
         <CardContent>
           <Carousel>
@@ -287,11 +319,19 @@ export default function BlendertoUnityPage() {
           <CardDescription>Create, Update, and Preset LODs.</CardDescription>
         </CardHeader>
         <CardContent>
-          <Image className="rounded-lg" src="/addons/images/blender-to-unity/lods.png" alt="LOD management panel in addon interface" width={256} height={256} />
+          <Image
+            className="rounded-lg"
+            src="/addons/images/blender-to-unity/lods.png"
+            alt="LOD management panel in addon interface"
+            width={256}
+            height={256}
+          />
         </CardContent>
         <CardHeader>
           <CardTitle>Create</CardTitle>
-          <CardDescription>Create LODs for the selected objects.</CardDescription>
+          <CardDescription>
+            Create LODs for the selected objects.
+          </CardDescription>
         </CardHeader>
         <CardContent>
           <Image
@@ -305,7 +345,9 @@ export default function BlendertoUnityPage() {
         </CardContent>
         <CardHeader>
           <CardTitle>Update</CardTitle>
-          <CardDescription>Update LODs for the selected objects.</CardDescription>
+          <CardDescription>
+            Update LODs for the selected objects.
+          </CardDescription>
         </CardHeader>
         <CardContent>
           <Image
@@ -336,7 +378,9 @@ export default function BlendertoUnityPage() {
       <Card id="rename-tool">
         <CardHeader>
           <CardTitle>Rename Tool</CardTitle>
-          <CardDescription>Rename objects and its Colliders and LODs.</CardDescription>
+          <CardDescription>
+            Rename objects and its Colliders and LODs.
+          </CardDescription>
         </CardHeader>
         <CardContent>
           <Image
@@ -353,7 +397,9 @@ export default function BlendertoUnityPage() {
       <Card id="export">
         <CardHeader>
           <CardTitle>Export</CardTitle>
-          <CardDescription>Export objects and collections to Unity or Disk.</CardDescription>
+          <CardDescription>
+            Export objects and collections to Unity or Disk.
+          </CardDescription>
           <CardDescription>
             - Add a folder path.<br></br>- Select the objects or collections.
             <br></br>- Hit export.
@@ -371,28 +417,34 @@ export default function BlendertoUnityPage() {
         </CardContent>
         <CardContent className="space-y-2">
           <CardDescription>
-            If you want to have colliders and create shader types in Unity automatically.
+            If you want to have colliders and create shader types in Unity
+            automatically.
           </CardDescription>
           <CardDescription>
-            - Import the <span>BUImporter_v3</span> script while the Unity project is open(drag-n-drop), it should
-            compile the script.
+            - Import the <span>BUImporter_v3</span> script while the Unity
+            project is open(drag-n-drop), it should compile the script.
           </CardDescription>
           <CardDescription>
-            - Install the <span>com.unity.nuget.newtonsoft-json</span> unity package (required for BUImporter_v3).
+            - Install the <span>com.unity.nuget.newtonsoft-json</span> unity
+            package (required for BUImporter_v3).
           </CardDescription>
         </CardContent>
         <CardContent className="space-y-2">
           <CardDescription>
-            To install the <span>com.unity.nuget.newtonsoft-json</span> package in Unity:
+            To install the <span>com.unity.nuget.newtonsoft-json</span> package
+            in Unity:
           </CardDescription>
           <CardDescription>
-            Step 1: Open Unity Package Manager, go to <span>Window {`>`} Package Manager</span> in the Unity Editor.
+            Step 1: Open Unity Package Manager, go to{" "}
+            <span>Window {`>`} Package Manager</span> in the Unity Editor.
           </CardDescription>
           <CardDescription>
-            Step 2: Add Package by name, click the + button in the top left corner of the Package Manager window.
+            Step 2: Add Package by name, click the + button in the top left
+            corner of the Package Manager window.
           </CardDescription>
           <CardDescription>
-            Step 3: Enter <span>com.unity.nuget.newtonsoft-json</span> as package name.
+            Step 3: Enter <span>com.unity.nuget.newtonsoft-json</span> as
+            package name.
           </CardDescription>
           <CardDescription>
             - learn more:

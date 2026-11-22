@@ -1,5 +1,19 @@
-import { Card, CardContent, CardDescription, CardFooter, CardHeader, CardTitle } from "@/components/ui/card";
-import { Table, TableBody, TableCell, TableHead, TableHeader, TableRow } from "@/components/ui/table";
+import {
+  Card,
+  CardContent,
+  CardDescription,
+  CardFooter,
+  CardHeader,
+  CardTitle,
+} from "@/components/ui/card";
+import {
+  Table,
+  TableBody,
+  TableCell,
+  TableHead,
+  TableHeader,
+  TableRow,
+} from "@/components/ui/table";
 import { buttonVariants } from "@/components/ui/button";
 import Link from "next/link";
 import Support from "@/components/support";
@@ -34,10 +48,12 @@ export default function QuickInterfacePage() {
         </CardHeader>
         <CardContent>
           <CardDescription>
-            Quick Interface is a user-friendly addon that greatly simplifies the management of workspace areas in
-            Blender. It's an indispensable tool for all Blender users. With Quick Interface, you can effortlessly
-            switch, split, duplicate, join, and swap areas using convenient hotkeys. This addon enhances your workflow,
-            making it more efficient and saving you time and effort.
+            Quick Interface is a user-friendly addon that greatly simplifies the
+            management of workspace areas in Blender. It's an indispensable tool
+            for all Blender users. With Quick Interface, you can effortlessly
+            switch, split, duplicate, join, and swap areas using convenient
+            hotkeys. This addon enhances your workflow, making it more efficient
+            and saving you time and effort.
           </CardDescription>
         </CardContent>
         {showCoupon && <Coupon />}
@@ -115,7 +131,8 @@ export default function QuickInterfacePage() {
           <CardTitle>Switch Area</CardTitle>
           <CardDescription>
             Switch area using the hotkey <code className="mr-1">SHIFT</code>
-            <code className="mr-1">SPACE</code>. Select an area from the pie menu.
+            <code className="mr-1">SPACE</code>. Select an area from the pie
+            menu.
           </CardDescription>
         </CardHeader>
         <CardContent>
@@ -137,8 +154,9 @@ export default function QuickInterfacePage() {
           <CardDescription>
             Split area using the hotkey <code className="mr-1">SHIFT</code>
             <code className="mr-1">CTRL</code>
-            <code className="mr-1">SPACE</code>. Select an area from the pie menu. You can split the area vertically or
-            horizontally with the mouse wheel.
+            <code className="mr-1">SPACE</code>. Select an area from the pie
+            menu. You can split the area vertically or horizontally with the
+            mouse wheel.
           </CardDescription>
           <CardDescription>
             <code className="mr-1">MOUSE WHEEL UP</code> Split Vertically
@@ -167,8 +185,8 @@ export default function QuickInterfacePage() {
           <CardTitle>Duplicate Area</CardTitle>
           <CardDescription>
             Duplicate area using the hotkey <code className="mr-1">ALT</code>
-            <code className="mr-1">SPACE</code>. Select an area from the pie menu. This will open a new window with the
-            selected area.
+            <code className="mr-1">SPACE</code>. Select an area from the pie
+            menu. This will open a new window with the selected area.
           </CardDescription>
         </CardHeader>
         <CardContent>

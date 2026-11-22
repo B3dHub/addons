@@ -1,4 +1,11 @@
-import { Card, CardContent, CardDescription, CardFooter, CardHeader, CardTitle } from "@/components/ui/card";
+import {
+  Card,
+  CardContent,
+  CardDescription,
+  CardFooter,
+  CardHeader,
+  CardTitle,
+} from "@/components/ui/card";
 import { buttonVariants } from "@/components/ui/button";
 import Link from "next/link";
 import Support from "@/components/support";
@@ -48,12 +55,16 @@ export default function QuickBakerPage() {
         </CardHeader>
         <CardContent>
           <CardDescription>
-            Quick Baker is an exceptional PBR texture-baking addon that brilliantly utilizes Blender's native baking
-            operator for baking <span>PBR</span>, <span>Mesh</span>, <span>Principled BSDF</span>, and{" "}
-            <span>Cycles</span> maps. It significantly enhances the Blender baking process for multiple objects with
-            multiple materials, offering unparalleled efficiency. Capable of baking both high-to-low and low-to-low poly
-            objects. It simplifies the baking process with an ingenious automatic cage setup. Designed with speed and
-            ease-of-use in mind, Quick Baker stands out as the ultimate tool for your baking needs.
+            Quick Baker is an exceptional PBR texture-baking addon that
+            brilliantly utilizes Blender's native baking operator for baking{" "}
+            <span>PBR</span>, <span>Mesh</span>, <span>Principled BSDF</span>,
+            and <span>Cycles</span> maps. It significantly enhances the Blender
+            baking process for multiple objects with multiple materials,
+            offering unparalleled efficiency. Capable of baking both high-to-low
+            and low-to-low poly objects. It simplifies the baking process with
+            an ingenious automatic cage setup. Designed with speed and
+            ease-of-use in mind, Quick Baker stands out as the ultimate tool for
+            your baking needs.
           </CardDescription>
         </CardContent>
         {showCoupon && <Coupon />}
@@ -89,7 +100,9 @@ export default function QuickBakerPage() {
       <Card id="high-to-low-poly-bake">
         <CardHeader>
           <CardTitle>High-to-Low Poly Bake</CardTitle>
-          <CardDescription>Bake high-to-low or low-to-low objects.</CardDescription>
+          <CardDescription>
+            Bake high-to-low or low-to-low objects.
+          </CardDescription>
         </CardHeader>
         <CardContent>
           <Image
@@ -106,7 +119,9 @@ export default function QuickBakerPage() {
       <Card id="single-texture-set">
         <CardHeader>
           <CardTitle>Single Texture Set</CardTitle>
-          <CardDescription>Bake multiple objects and materials into single texture set.</CardDescription>
+          <CardDescription>
+            Bake multiple objects and materials into single texture set.
+          </CardDescription>
         </CardHeader>
         <CardContent>
           <Image
@@ -123,7 +138,9 @@ export default function QuickBakerPage() {
       <Card id="multiple-texture-set">
         <CardHeader>
           <CardTitle>Multiple Texture Set</CardTitle>
-          <CardDescription>Bake multiple objects and materials into separate texture set.</CardDescription>
+          <CardDescription>
+            Bake multiple objects and materials into separate texture set.
+          </CardDescription>
         </CardHeader>
         <CardContent>
           <Image
@@ -140,7 +157,9 @@ export default function QuickBakerPage() {
       <Card id="auto-cage">
         <CardHeader>
           <CardTitle>Auto Cage</CardTitle>
-          <CardDescription>Automatically create/adjust cage objects for high-to-low bake.</CardDescription>
+          <CardDescription>
+            Automatically create/adjust cage objects for high-to-low bake.
+          </CardDescription>
         </CardHeader>
         <CardContent>
           <Image
@@ -157,7 +176,9 @@ export default function QuickBakerPage() {
       <Card id="uv-unwrap-pack">
         <CardHeader>
           <CardTitle>UV Unwrap & Pack</CardTitle>
-          <CardDescription>Create a bake-ready UV map with Smart UV Project and Pack Islands.</CardDescription>
+          <CardDescription>
+            Create a bake-ready UV map with Smart UV Project and Pack Islands.
+          </CardDescription>
         </CardHeader>
         <CardContent>
           <Image
@@ -174,7 +195,9 @@ export default function QuickBakerPage() {
       <Card id="auto-udim-bake">
         <CardHeader>
           <CardTitle>Auto UDIM Bake</CardTitle>
-          <CardDescription>Automatically bake UDIM maps based on UV layout.</CardDescription>
+          <CardDescription>
+            Automatically bake UDIM maps based on UV layout.
+          </CardDescription>
         </CardHeader>
         <CardContent>
           <Image
@@ -191,7 +214,9 @@ export default function QuickBakerPage() {
       <Card id="channel-packing">
         <CardHeader>
           <CardTitle>Channel Packing</CardTitle>
-          <CardDescription>Pack multiple maps into one image (ideal for game engines).</CardDescription>
+          <CardDescription>
+            Pack multiple maps into one image (ideal for game engines).
+          </CardDescription>
         </CardHeader>
         <CardContent>
           <Image
@@ -208,7 +233,9 @@ export default function QuickBakerPage() {
       <Card id="vertex-color-material-id">
         <CardHeader>
           <CardTitle>Vertex Color for Material ID</CardTitle>
-          <CardDescription>Create vertex color for material id map.</CardDescription>
+          <CardDescription>
+            Create vertex color for material id map.
+          </CardDescription>
         </CardHeader>
         <CardContent>
           <Image
@@ -251,7 +278,8 @@ export default function QuickBakerPage() {
             >
               Quick Decal
             </Link>{" "}
-            or any custom <code className="text-foreground">_decal</code> child mesh object.
+            or any custom <code className="text-foreground">_decal</code> child
+            mesh object.
           </CardDescription>
         </CardHeader>
         <CardContent>
@@ -269,7 +297,9 @@ export default function QuickBakerPage() {
       <Card id="map-preview">
         <CardHeader>
           <CardTitle>Map Preview</CardTitle>
-          <CardDescription>Preview maps before baking (e.g. AO, Curvature, etc).</CardDescription>
+          <CardDescription>
+            Preview maps before baking (e.g. AO, Curvature, etc).
+          </CardDescription>
         </CardHeader>
         <CardContent>
           <Image
@@ -303,7 +333,9 @@ export default function QuickBakerPage() {
       <Card id="udim-node-bake">
         <CardHeader>
           <CardTitle>UDIM Node Bake</CardTitle>
-          <CardDescription>Bake shader nodes into image for UDIM object.</CardDescription>
+          <CardDescription>
+            Bake shader nodes into image for UDIM object.
+          </CardDescription>
         </CardHeader>
         <CardContent>
           <Image
@@ -340,13 +372,16 @@ export default function QuickBakerPage() {
         </CardHeader>
         <CardContent>
           <CardDescription>
-            Only works with <span>Principled BSDF</span>, <span>Mix Shader</span>, and <span>Add Shader</span> nodes.
+            Only works with <span>Principled BSDF</span>,{" "}
+            <span>Mix Shader</span>, and <span>Add Shader</span> nodes.
           </CardDescription>
         </CardContent>
         <CardFooter>
           <CardDescription>
-            If you encounter the <span>Out of Memory</span> error, you should lower the processes count to 1-2 in the
-            Global Bake panel. The higher process count is useful when baking low-resolution maps (e.g. 1K).
+            If you encounter the <span>Out of Memory</span> error, you should
+            lower the processes count to 1-2 in the Global Bake panel. The
+            higher process count is useful when baking low-resolution maps (e.g.
+            1K).
           </CardDescription>
         </CardFooter>
       </Card>
