@@ -3,6 +3,7 @@ import "./globals.css";
 import { Metadata } from "next";
 import { Inter, Geist_Mono } from "next/font/google";
 import { cn } from "@/lib/utils";
+import IframeHeight from "@/components/iframe-height";
 
 const inter = Inter({
   variable: "--font-inter",
@@ -27,7 +28,8 @@ export default function RootLayout({
   return (
     <html lang="en" suppressHydrationWarning data-scroll-behavior="smooth">
       <head />
-      <body className={cn(inter.variable, geistMono.variable, "light")}>
+      <body className={cn(inter.variable, geistMono.variable, "light", "px-4")}>
+        <IframeHeight />
         {children}
       </body>
     </html>
