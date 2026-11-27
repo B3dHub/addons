@@ -28,7 +28,7 @@ export default function RootLayout({
   return (
     <html lang="en" suppressHydrationWarning data-scroll-behavior="smooth">
       <head />
-      <body className={cn(inter.variable, geistMono.variable, "light", "px-4")}>
+      <body className={cn(inter.variable, geistMono.variable, "light")}>
         <IframeHeight />
         {children}
       </body>

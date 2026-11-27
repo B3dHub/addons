@@ -29,3 +29,15 @@ export default function IframeHeight() {
 
   return null;
 }
+
+// <iframe id="b3dhub-bundle"
+//   src="https://b3dhub.github.io/addons/bundles/bridge-addons"
+//   title="Bridge Addons" loading="lazy"
+//   style="width:100%;height:4000px;border:0;display:block;"></iframe>
+// <script>
+//   addEventListener("message", function (e) {
+//     if (e.origin !== "https://b3dhub.github.io") return;
+//     if (e.data && e.data.type === "b3dhub:height")
+//       document.getElementById("b3dhub-bundle").style.height = e.data.height + "px";
+//   });
+// </script>
