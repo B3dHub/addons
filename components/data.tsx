@@ -7,16 +7,16 @@ export const Data = [
     info: "Baking",
   },
   {
-    productURL: "/megascans-bridge",
-    imageURL: "/addons/images/megascans-bridge/thumb.png",
-    title: "Megascans Bridge",
+    productURL: "/fab-bridge",
+    imageURL: "/addons/images/fab-bridge/thumb.png",
+    title: "Fab Bridge",
     price: "$20 - $200",
     info: "Object",
   },
   {
-    productURL: "/fab-bridge",
-    imageURL: "/addons/images/fab-bridge/thumb.png",
-    title: "Fab Bridge",
+    productURL: "/megascans-bridge",
+    imageURL: "/addons/images/megascans-bridge/thumb.png",
+    title: "Megascans Bridge",
     price: "$20 - $200",
     info: "Object",
   },
@@ -46,7 +46,7 @@ export const Data = [
     imageURL: "/addons/images/on-screen-key/thumb.png",
     title: "On-Screen Key",
     price: "$10 - $100",
-    info: "Interface",
+    info: "3D View",
   },
   {
     productURL: "/arkit-to-metahuman",
@@ -90,7 +90,6 @@ export const Data = [
     price: "$10 - $100",
     info: "Object",
   },
-
   {
     productURL: "/blender-to-unity",
     imageURL: "/addons/images/blender-to-unity/thumb.png",
@@ -112,11 +111,48 @@ export const Data = [
     price: "$20 - $200",
     info: "Export",
   },
+
   {
-    productURL: "/blender-to-game-engine",
-    imageURL: "/addons/images/blender-to-game-engine/thumb.png",
-    title: "Blender to Game Engine (Unity, Unreal & Godot) Bundle",
+    productURL: "/bundles/material-addons",
+    imageURL: "/addons/images/bundles/material-addons/thumb.png",
+    title: "Material Addons (Quick Baker & Quick Decal) Bundle",
+    price: "$40 - $400",
+    info: "Bundle",
+  },
+  {
+    productURL: "/bundles/bridge-addons",
+    imageURL: "/addons/images/bundles/bridge-addons/thumb.png",
+    title: "Bridge Addons (Fab, Megascans & Cargo) Bundle",
+    price: "$45 - $450",
+    info: "Bundle",
+  },
+  {
+    productURL: "/bundles/modeling-addons",
+    imageURL: "/addons/images/bundles/modeling-addons/thumb.png",
+    title: "Modeling Addons (Knife Circle & Quick Replace) Bundle",
+    price: "$20 - $200",
+    info: "Bundle",
+  },
+  {
+    productURL: "/bundles/viewport-addons",
+    imageURL: "/addons/images/bundles/viewport-addons/thumb.png",
+    title:
+      "Viewport Addons (Quick Measure, On-Screen Key & Camera Preview) Bundle",
+    price: "$30 - $300",
+    info: "Bundle",
+  },
+  {
+    productURL: "/bundles/interface-addons",
+    imageURL: "/addons/images/bundles/interface-addons/thumb.png",
+    title: "Interface Addons (Quick Interface & Quick Theme) Bundle",
+    price: "$15 - $150",
+    info: "Bundle",
+  },
+  {
+    productURL: "/bundles/export-addons",
+    imageURL: "/addons/images/bundles/export-addons/thumb.png",
+    title: "Export Addons (Unity, Unreal & Godot) Bundle",
     price: "$50 - $500",
-    info: "Export",
+    info: "Bundle",
   },
 ];

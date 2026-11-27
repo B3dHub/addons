@@ -21,8 +21,8 @@ Static Next.js 16 marketing site for B3dHub Blender addons, exported to GitHub P
 
 ## Structure
 
-- `components/data.tsx` is the product registry. It drives both the home grid and the shared "Other Add-ons" grid. `productURL` is the internal route and the SuperHive slug (`https://superhivemarket.com/products<productURL>`); `imageURL` is `/addons/images/<slug>/thumb.png`.
-- Per addon: `app/<slug>/page.tsx` (card-based marketing page, wrapper `max-w-208`, ends with `<Support>`, `<OtherAddons />`, `<Affiliate />`), `app/<slug>/docs/page.tsx` (installation/workflow docs, not linked from the site), `app/<slug>/README.md` (product copy), and `public/images/<slug>/`. The `blender-to-game-engine` bundle has no docs page.
+- `components/data.tsx` is the product registry. It drives both the home grid and the shared "Other Add-ons" grid. `productURL` is the internal route and the SuperHive slug (`https://superhivemarket.com/products<productURL>`, or `https://superhivemarket.com<productURL>` for `/bundles/...` entries); `imageURL` is `/addons/images/<slug>/thumb.png` (`/addons/images/bundles/<slug>/thumb.png` for bundles).
+- Per addon: `app/<slug>/page.tsx` (card-based marketing page, wrapper `max-w-208`, ends with `<Support>`, `<OtherAddons />`, `<Affiliate />`), `app/<slug>/docs/page.tsx` (installation/workflow docs, not linked from the site), `app/<slug>/README.md` (product copy), and `public/images/<slug>/`. Bundles live in `app/bundles/<slug>/` and follow the same structure, including a docs page; their thumbnails live in `public/images/bundles/<slug>/`.
 - Adding an addon means updating `components/data.tsx` plus the page, docs, README, and image folder.
 - `app/more` is a transparent-background iframe widget (`/addons/more?ref=...`) excluded from indexing; keep it client-side.
 

@@ -27,7 +27,7 @@ export default function OtherAddons({
         <div className="grid grid-cols-2 md:grid-cols-3 gap-4 justify-items-center">
           {Data.map((item, index) => (
             <Link
-              href={`https://superhivemarket.com/products${item.productURL}${refQuery}`}
+              href={`https://superhivemarket.com${item.productURL.startsWith("/bundles/") ? "" : "/products"}${item.productURL}${refQuery}`}
               target="_blank"
               key={index}
               aria-label={item.title}
